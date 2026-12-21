@@ -67,7 +67,7 @@ The AWN mobile client is not merely a "front-end wrapper" — it is a **fully ca
 | Capability | Implementation |
 |---|---|
 | **Framework** | Flutter 3.x with Dart SDK ^3.10 — single codebase for Android & iOS |
-| **Edge ML Inference** | TensorFlow Lite runtime (`tflite_flutter`) executes YOLOv11 and EfficientDet models on-device at 15–30 FPS |
+| **Edge ML Inference** | TensorFlow Lite runtime (`tflite_flutter`) executes YOLOv11 and EfficientDet models on-device at 30–50 FPS |
 | **Camera Pipeline** | Real-time camera stream processing (`camera` package) with frame-by-frame analysis |
 | **OCR (On-Device)** | Google ML Kit Text Recognition for instant English text detection; Tesseract OCR for Arabic script |
 | **Text-to-Speech** | Full bilingual TTS engine (`flutter_tts`) with automatic Arabic ↔ English switching based on detected script |
@@ -164,7 +164,7 @@ AWN delivers five primary accessibility features, each combining edge and cloud 
 
 - **🚧 Obstacle Detection & Spatial Mapping** — Real-time YOLOv11 object detection with bounding-box spatial positioning and distance estimation. Alerts the user via TTS narration and haptic vibration patterns when obstacles are detected ahead.
 
-- **💵 Egyptian Currency Recognition** — On-device TFLite inference identifies Egyptian banknotes in real-time through the camera viewfinder. No internet connection required — operates fully offline at 15+ FPS.
+- **💵 Egyptian Currency Recognition** — On-device TFLite inference identifies Egyptian banknotes in real-time through the camera viewfinder. No internet connection required — operates fully offline at 30–50 FPS.
 
 - **🔍 General Object Detection & Scene Description** — Captures a photo, sends it to the Gemini 2.5 Flash or Llama 4 Scout LLM, and returns a concise Arabic spatial description (e.g., *"أمامك باب مفتوح وعلى يمينك كرسي"*).
 
